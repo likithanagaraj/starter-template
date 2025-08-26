@@ -1,5 +1,5 @@
-import { Text, View } from "react-native";
 
+import { Text, View } from "react-native";
 export default function Index() {
   return (
     <View
@@ -9,7 +9,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text className="text-xl font-medium">
+      <Text className="text-xl font-medium text-red-500">
         Edit app/index.tsx to edit this screen.
       </Text>
     </View>
